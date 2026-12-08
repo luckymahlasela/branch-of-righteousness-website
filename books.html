@@ -1,199 +1,618 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Books | Branch of Righteousness</title>
 <meta name="description" content="Books by Lucky Mahlasela: Beyond the Veil, Still on Milk, and new titles on faith, leadership, and relationships.">
+<link rel="canonical" href="https://branchofrighteousness.org/books.html">
 <meta property="og:title" content="Books | Branch of Righteousness">
 <meta property="og:description" content="Books by Lucky Mahlasela: Beyond the Veil, Still on Milk, and new titles on faith, leadership, and relationships.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://branchofrighteousness.org/books.html">
+<meta property="og:site_name" content="Branch of Righteousness">
 <meta property="og:image" content="https://branchofrighteousness.org/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--gold:#B8963E;--gold-dark:#8A6D26;--charcoal:#2B2B2B;--ink:#1C1C1C;--ivory:#F5F0E6;--muted:#BDB5A4}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--ink);color:var(--ivory);font-family:'Lora',Georgia,'Times New Roman',serif;font-size:18px;line-height:1.7}
-a{color:var(--gold);text-decoration:none}
-a:hover{text-decoration:underline}
-header.site{position:sticky;top:0;z-index:20;background:rgba(28,28,28,.96);border-bottom:1px solid rgba(184,150,62,.35)}
-.bar{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between}
-.brand{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.45rem;font-weight:600;color:var(--ivory);letter-spacing:.02em}
-.brand span{color:var(--gold)}
-nav.menu a{color:var(--ivory);margin-left:20px;font-size:.92rem;letter-spacing:.06em;text-transform:uppercase}
-nav.menu a.here{color:var(--gold)}
-.burger{display:none;background:none;border:1px solid var(--gold);color:var(--gold);font-size:1.4rem;line-height:1;padding:6px 12px;border-radius:4px}
-@media (max-width:860px){
- .burger{display:block}
- nav.menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--ink);border-bottom:1px solid rgba(184,150,62,.35);padding:8px 20px 16px}
- nav.menu.open{display:block}
- nav.menu a{display:block;margin:0;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+  :root{
+    --stone:#F2F1EC;
+    --stone-deep:#E8E5DA;
+    --ink:#1C2331;
+    --ink-soft:#3C4456;
+    --gold:#A9812E;
+    --gold-soft:#C9A75C;
+    --green:#2F4A3C;
+    --line:#D9D4C4;
+    --white:#FFFFFF;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--stone);
+    color:var(--ink);
+    font-family:'Inter', sans-serif;
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    letter-spacing:-0.01em;
+    color:var(--ink);
+  }
+  .mono{
+    font-family:'IBM Plex Mono', monospace;
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+    font-size:0.72rem;
+  }
+  a{color:inherit;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:960px; margin:0 auto; padding:0 28px;}
+  .wrap-narrow{max-width:740px; margin:0 auto; padding:0 28px;}
+
+  /* Focus visibility */
+  a:focus-visible, button:focus-visible{
+    outline:2px solid var(--gold);
+    outline-offset:3px;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important; transition:none !important;}
+  }
+
+  /* ===== NAV ===== */
+  nav{
+    position:sticky; top:0; z-index:50;
+    background:rgba(242,241,236,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  nav .wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    height:64px;
+  }
+  .brand{
+    font-family:'Fraunces', serif; font-weight:600; font-size:1.05rem;
+    display:flex; align-items:center; gap:10px;
+  }
+  .brand .mark{
+  width:30px; height:36px;
+  display:flex; align-items:center; justify-content:center;
+  color:var(--gold);
 }
-.hero{text-align:center;padding:70px 20px 40px;max-width:820px;margin:0 auto}
-.eyebrow{font-size:.8rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
-h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:3rem;line-height:1.15;margin:.35em 0 .3em}
-.rule{width:90px;height:1px;background:var(--gold);margin:22px auto;position:relative}
-.rule:after{content:"\2726";position:absolute;left:50%;top:-.62em;transform:translateX(-50%);background:var(--ink);color:var(--gold);padding:0 .5em;font-size:.8rem}
-.lead{color:var(--muted);font-size:1.08rem;margin:0 auto;max-width:640px}
-main{max-width:860px;margin:0 auto;padding:10px 20px 70px}
-h2.group{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:1.7rem;color:var(--gold);margin:46px 0 6px}
-.group-note{color:var(--muted);font-size:.95rem;margin:0 0 18px}
-.card{display:block;background:var(--charcoal);border-left:3px solid var(--gold);border-radius:4px;padding:22px 24px;margin:0 0 18px;color:var(--ivory)}
-.card:hover{text-decoration:none;background:#323232}
-.meta{display:block;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-.card h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:1.65rem;line-height:1.25;margin:.2em 0 .35em;color:var(--ivory)}
-.card p{margin:0 0 .9em;color:#DDD6C6;font-size:1rem}
-.btn{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:9px 18px;border-radius:3px;font-size:.88rem;letter-spacing:.08em;text-transform:uppercase}
-.card:hover .btn{background:var(--gold);color:var(--ink)}
-.badge{display:inline-block;background:rgba(184,150,62,.16);color:var(--gold);font-size:.7rem;letter-spacing:.14em;padding:2px 8px;border-radius:3px;margin-left:8px;vertical-align:middle}
-.back{text-align:center;margin:40px 0 0}
-footer.site{border-top:1px solid rgba(184,150,62,.35);text-align:center;padding:34px 20px 44px;color:var(--muted);font-size:.92rem}
-footer.site .mark{color:var(--gold);font-family:'Cormorant Garamond',Georgia,serif;font-size:1.3rem}
-footer.site em{display:block;margin:.4em 0 1em}
-@media (max-width:600px){h1{font-size:2.4rem}.card{padding:18px 18px}}
-.book{display:flex;gap:22px;align-items:flex-start;background:var(--charcoal);border-left:3px solid var(--gold);border-radius:4px;padding:22px;margin:0 0 22px}
-.book img{width:150px;height:auto;flex:0 0 150px;border-radius:3px;box-shadow:0 6px 18px rgba(0,0,0,.45)}
-.book .info{flex:1;min-width:0}
-.book h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:1.65rem;line-height:1.25;margin:.15em 0 .1em;color:var(--ivory)}
-.book .sub{display:block;font-style:italic;color:var(--muted);font-size:.98rem;margin:0 0 .7em}
-.book p{margin:0 0 .85em;color:#DDD6C6;font-size:1rem}
-.status{display:inline-block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;padding:3px 9px;border-radius:3px;margin-bottom:.7em}
-.status.live{background:rgba(184,150,62,.18);color:var(--gold)}
-.status.soon{background:rgba(255,255,255,.08);color:var(--muted)}
-.buy{margin-right:10px}
-@media (max-width:600px){.book{display:block}.book img{display:block;margin:0 auto 16px;width:190px}}
+.brand .mark svg{ width:100%; height:100%; }
+  .navlinks{display:flex; gap:28px; font-size:0.88rem;}
+  .navlinks a{text-decoration:none; color:var(--ink-soft); transition:color 0.2s;}
+  .navlinks a:hover{color:var(--gold);}
+  @media (max-width:640px){ .navlinks{display:none;} }
+
+  /* ===== MOBILE NAV TOGGLE ===== */
+  .nav-toggle{
+    display:none;
+    background:none; border:none; cursor:pointer;
+    width:40px; height:40px; padding:8px;
+    align-items:center; justify-content:center;
+  }
+  .nav-toggle span{
+    display:block; width:100%; height:2px; background:var(--ink);
+    position:relative; transition:background 0.2s ease;
+  }
+  .nav-toggle span::before, .nav-toggle span::after{
+    content:''; position:absolute; left:0; width:100%; height:2px;
+    background:var(--ink); transition:transform 0.2s ease, top 0.2s ease;
+  }
+  .nav-toggle span::before{ top:-8px; }
+  .nav-toggle span::after{ top:8px; }
+  .nav-toggle[aria-expanded="true"] span{ background:transparent; }
+  .nav-toggle[aria-expanded="true"] span::before{ top:0; transform:rotate(45deg); }
+  .nav-toggle[aria-expanded="true"] span::after{ top:0; transform:rotate(-45deg); }
+  @media (max-width:640px){ .nav-toggle{ display:flex; } }
+
+  .mobile-menu{
+    display:none;
+    flex-direction:column;
+    background:var(--parchment, #F2F1EC);
+    border-bottom:1px solid var(--line);
+  }
+  .mobile-menu.open{ display:flex; }
+  .mobile-menu a{
+    text-decoration:none; color:var(--ink-soft);
+    padding:14px 28px; font-size:0.95rem;
+    border-top:1px solid var(--line);
+  }
+  .mobile-menu a:hover, .mobile-menu a:active{ color:var(--gold); }
+  @media (min-width:641px){ .mobile-menu{ display:none !important; } }
+
+  /* ===== HERO ===== */
+  .hero{
+    padding:100px 0 90px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero .wrap{position:relative; z-index:2;}
+  .eyebrow{
+    color:var(--gold); margin-bottom:22px; display:flex; align-items:center; gap:10px;
+  }
+  .eyebrow::before{
+    content:''; width:22px; height:1px; background:var(--gold);
+  }
+  .hero h1{
+    font-size:clamp(2.4rem, 5.5vw, 4.1rem);
+    line-height:1.05;
+    max-width:11ch;
+    margin-bottom:28px;
+  }
+  .hero .sub{
+    font-size:1.15rem;
+    color:var(--ink-soft);
+    max-width:46ch;
+    margin-bottom:40px;
+  }
+  .hero .ctas{display:flex; gap:16px; flex-wrap:wrap;}
+
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:14px 26px;
+    font-family:'Inter', sans-serif; font-weight:600; font-size:0.92rem;
+    border-radius:2px;
+    text-decoration:none;
+    border:1px solid transparent;
+    cursor:pointer;
+    transition:transform 0.15s ease, background 0.2s ease, border-color 0.2s ease;
+  }
+  .btn:hover{ transform:translateY(-1px); }
+  .btn-primary{ background:var(--ink); color:var(--stone); }
+  .btn-primary:hover{ background:var(--green); }
+  .btn-ghost{ border-color:var(--ink); color:var(--ink); }
+  .btn-ghost:hover{ border-color:var(--gold); color:var(--gold); }
+
+  /* Seal graphic in hero */
+  .seal{
+    position:absolute;
+    right:-60px; top:40px;
+    width:340px; height:340px;
+    border-radius:50%;
+    border:1px solid var(--line);
+    opacity:0.6;
+    z-index:1;
+  }
+  .seal::before{
+    content:'';
+    position:absolute; inset:26px;
+    border-radius:50%;
+    border:1px solid var(--gold-soft);
+  }
+  @media (max-width:900px){ .seal{ display:none; } }
+
+  /* ===== SECTION shared ===== */
+  section{ padding:86px 0; border-top:1px solid var(--line); }
+  .section-head{ margin-bottom:52px; max-width:60ch; }
+  .section-head .mono{ color:var(--gold); margin-bottom:14px; display:block; }
+  .section-head h2{ font-size:clamp(1.7rem, 3.4vw, 2.3rem); margin-bottom:16px; }
+  .section-head p{ color:var(--ink-soft); font-size:1.02rem; }
+
+  /* ===== MANDATE quote ===== */
+  .mandate{
+    background:var(--ink);
+    color:var(--stone);
+    border-top:none;
+  }
+  .mandate blockquote{
+    font-family:'Fraunces', serif;
+    font-weight:400;
+    font-style:italic;
+    font-size:clamp(1.3rem, 2.6vw, 1.75rem);
+    line-height:1.5;
+    max-width:34ch;
+  }
+  .mandate .attrib{
+    margin-top:28px; color:var(--gold-soft);
+  }
+
+  /* ===== FOUNDATIONS (linear build, since it's a real progression) ===== */
+  .stones{
+    display:flex; flex-direction:column-reverse;
+    gap:2px;
+    max-width:640px;
+  }
+  .stone-row{
+    display:grid;
+    grid-template-columns:56px 1fr;
+    align-items:center;
+    gap:20px;
+    background:var(--white);
+    border:1px solid var(--line);
+    padding:18px 22px;
+  }
+  .stone-num{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:1.1rem;
+    color:var(--gold);
+    text-align:center;
+  }
+  .stone-row h3{
+    font-size:1.02rem; font-weight:600; margin-bottom:3px;
+  }
+  .stone-row p{ color:var(--ink-soft); font-size:0.92rem; }
+  .stones-note{
+    margin-top:22px; font-size:0.9rem; color:var(--ink-soft); max-width:52ch;
+    padding-left:2px;
+  }
+  .stones-note strong{ color:var(--ink); }
+
+  /* ===== ABOUT ===== */
+  .about-body{ max-width:64ch; }
+  .about-body p{ color:var(--ink-soft); font-size:1.02rem; margin-bottom:18px; }
+  .about-body p:first-child{ color:var(--ink); font-size:1.08rem; }
+
+  /* book blurb split */
+  .book-split{
+    display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start;
+  }
+  @media (max-width:760px){ .book-split{ grid-template-columns:1fr; } }
+  .book-cover{
+    aspect-ratio:3/4.2;
+    background:linear-gradient(160deg, var(--ink) 0%, #262f42 60%, var(--green) 100%);
+    border-radius:2px;
+    display:flex; flex-direction:column; justify-content:center; align-items:center;
+    text-align:center; padding:40px;
+    color:var(--stone);
+  }
+  .book-cover .mono{ color:var(--gold-soft); margin-bottom:18px; }
+  .book-cover h3{ font-size:1.5rem; color:var(--stone); line-height:1.25; margin-bottom:14px; }
+  .book-cover .author{ color:var(--gold-soft); font-size:0.85rem; letter-spacing:0.05em; }
+  .book-copy p{ margin-bottom:18px; color:var(--ink-soft); }
+  .book-copy p:first-child{ color:var(--ink); font-size:1.05rem; }
+  .book-ctas{ display:flex; gap:14px; flex-wrap:wrap; margin-top:8px; }
+
+  /* ===== RHYTHM cards ===== */
+  .rhythm-grid{
+    display:grid; grid-template-columns:1fr 1fr; gap:2px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  @media (max-width:640px){ .rhythm-grid{ grid-template-columns:1fr; } }
+  .rhythm-card{ background:var(--white); padding:32px; }
+  .rhythm-card .mono{ color:var(--gold); margin-bottom:14px; display:block; }
+  .rhythm-card h3{ font-size:1.3rem; margin-bottom:10px; }
+  .rhythm-card p{ color:var(--ink-soft); font-size:0.95rem; }
+
+  /* ===== CYCLE wheel (circular, since it repeats) ===== */
+  .cycle-wrap{
+    display:grid; grid-template-columns:280px 1fr; gap:56px; align-items:center;
+  }
+  @media (max-width:760px){ .cycle-wrap{ grid-template-columns:1fr; } }
+  .wheel{
+    position:relative; width:260px; height:260px; margin:0 auto;
+  }
+  .wheel-ring{
+    position:absolute; inset:0; border-radius:50%;
+    border:1px dashed var(--line);
+  }
+  .wheel-center{
+    position:absolute; inset:76px; border-radius:50%;
+    background:var(--ink); color:var(--stone);
+    display:flex; align-items:center; justify-content:center;
+    text-align:center; font-family:'Fraunces', serif; font-size:0.95rem; font-weight:600;
+    line-height:1.2; padding:10px;
+  }
+  .wheel-node{
+    position:absolute; width:64px; height:64px; margin:-32px;
+    border-radius:50%; background:var(--white); border:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center;
+    text-align:center; font-size:0.62rem; font-weight:600; color:var(--ink-soft);
+    padding:6px; line-height:1.15;
+  }
+  .cycle-list{ display:flex; flex-direction:column; gap:0; }
+  .cycle-item{
+    display:flex; gap:16px; padding:14px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .cycle-item:first-child{ border-top:1px solid var(--line); }
+  .cycle-item .mono{ color:var(--gold); min-width:26px; }
+  .cycle-item span.name{ font-weight:600; }
+  .cycle-item span.desc{ color:var(--ink-soft); font-size:0.9rem; display:block; }
+
+  /* ===== MONTHLY TEACHING ===== */
+  .teaching-featured{
+    background:var(--white); border:1px solid var(--line);
+    padding:44px; margin-bottom:48px;
+    display:grid; grid-template-columns:180px 1fr; gap:40px; align-items:start;
+  }
+  @media (max-width:700px){ .teaching-featured{ grid-template-columns:1fr; padding:30px 26px; } }
+  .teaching-when{
+    display:flex; flex-direction:column; gap:6px;
+  }
+  .teaching-when .month{
+    font-family:'Fraunces', serif; font-weight:600; font-size:1.4rem; line-height:1.1;
+  }
+  .teaching-when .mono{ color:var(--gold); }
+  .teaching-body h3{ font-size:1.5rem; margin-bottom:14px; }
+  .teaching-body p{ color:var(--ink-soft); margin-bottom:18px; }
+  .teaching-body p:last-of-type{ margin-bottom:26px; }
+
+  .teaching-archive-head{
+    font-size:0.82rem; font-weight:600; color:var(--ink-soft);
+    text-transform:uppercase; letter-spacing:0.04em;
+    margin-bottom:2px; padding-bottom:14px;
+  }
+  .teaching-archive{ display:flex; flex-direction:column; }
+  .teaching-item{
+    display:flex; gap:20px; align-items:baseline;
+    padding:18px 0; border-bottom:1px solid var(--line);
+  }
+  .teaching-item:first-child{ border-top:1px solid var(--line); }
+  .teaching-item .mono{ color:var(--gold); min-width:100px; }
+  .teaching-item .name{ font-weight:600; flex:1; }
+  .teaching-item .theme{ color:var(--ink-soft); font-size:0.88rem; }
+  a.teaching-item-link{ text-decoration:none; transition:background 0.15s ease; }
+  a.teaching-item-link:hover{ background:var(--stone-deep); }
+  a.teaching-item-link .name{ transition:color 0.15s ease; }
+  a.teaching-item-link:hover .name{ color:var(--gold); }
+  @media (max-width:640px){
+    .teaching-item{ flex-wrap:wrap; }
+    .teaching-item .mono{ min-width:auto; }
+  }
+
+  /* ===== GROUPS ===== */
+  .groups-grid{
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:2px;
+    background:var(--line); border:1px solid var(--line);
+  }
+  @media (max-width:860px){ .groups-grid{ grid-template-columns:1fr; } }
+  .group-card{
+    background:var(--white); padding:34px 30px;
+    display:flex; flex-direction:column; height:100%;
+  }
+  .group-icon{
+    width:44px; height:44px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    margin-bottom:22px; font-size:1.1rem;
+    border:1px solid var(--line);
+  }
+  .group-card h3{ font-size:1.15rem; margin-bottom:8px; }
+  .group-card .tag{
+    color:var(--gold); margin-bottom:14px; display:block;
+  }
+  .group-card p{ color:var(--ink-soft); font-size:0.92rem; flex-grow:1; margin-bottom:22px; }
+  .group-card .btn{ align-self:flex-start; }
+
+  /* ===== JOIN FORM ===== */
+  .join-panel{
+    background:var(--white); border:1px solid var(--line);
+    padding:44px;
+  }
+  @media (max-width:640px){ .join-panel{ padding:30px 24px; } }
+  .join-grid{ display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-bottom:22px; }
+  @media (max-width:640px){ .join-grid{ grid-template-columns:1fr; } }
+  .field{ display:flex; flex-direction:column; gap:8px; }
+  .field label{ font-size:0.82rem; font-weight:600; color:var(--ink-soft); }
+  .field input, .field select, .field textarea{
+    font-family:'Inter', sans-serif; font-size:0.95rem;
+    padding:12px 14px; border:1px solid var(--line); border-radius:2px;
+    background:var(--stone); color:var(--ink);
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{
+    outline:none; border-color:var(--gold);
+  }
+  .field-full{ grid-column:1/-1; }
+  .join-note{ font-size:0.85rem; color:var(--ink-soft); margin-top:16px; }
+  
+  /* ===== GIVE ===== */
+  .give-grid{
+    display:grid; grid-template-columns:1fr 1fr; gap:2px;
+    background:var(--line); border:1px solid var(--line);
+  }
+  @media (max-width:640px){ .give-grid{ grid-template-columns:1fr; } }
+  .give-card{ background:var(--white); padding:34px 32px; }
+  .give-card h3{ font-size:1.25rem; margin-bottom:16px; }
+  .give-details{ display:flex; flex-direction:column; gap:10px; margin-top:6px; }
+  .give-row{
+    display:flex; justify-content:space-between; gap:14px;
+    font-size:0.9rem; border-bottom:1px solid var(--line); padding-bottom:9px;
+  }
+  .give-row:last-child{ border-bottom:none; padding-bottom:0; }
+  .give-row .label{ color:var(--ink-soft); }
+  .give-row .value{
+    font-family:'IBM Plex Mono', monospace; font-size:0.82rem;
+    text-align:right; color:var(--ink);
+  }
+
+  /* ===== FOOTER ===== */
+  footer{
+    background:var(--ink); color:var(--stone);
+    padding:56px 0 36px;
+  }
+  footer .wrap{
+    display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:24px;
+  }
+  footer .brand{ color:var(--stone); }
+  footer .brand .mark{ border-color:var(--gold-soft); color:var(--gold-soft); }
+  footer .foot-verse{
+    font-family:'Fraunces', serif; font-style:italic; color:#9AA3B5; max-width:36ch; font-size:0.95rem;
+  }
+  footer .copyline{
+    width:100%; margin-top:36px; padding-top:24px; border-top:1px solid #333c50;
+    font-size:0.78rem; color:#7B8398;
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;
+  }
+
+  .navlinks a.here, .mobile-menu a.here{ color:var(--gold); }
+  .page-hero{ padding:84px 0 56px; }
+  .page-hero h1{ font-size:clamp(2.2rem,5vw,3.4rem); line-height:1.08; margin-bottom:20px; }
+  .page-hero .sub{ font-size:1.12rem; color:var(--ink-soft); max-width:52ch; }
+  .group-title{ font-size:clamp(1.5rem,3vw,1.9rem); margin-bottom:8px; }
+  .group-note{ color:var(--ink-soft); margin-bottom:28px; max-width:60ch; }
+  .lib-card{ display:block; background:var(--white); border:1px solid var(--line); border-left:3px solid var(--gold); padding:26px 28px; margin-bottom:18px; text-decoration:none; color:var(--ink); transition:transform .15s ease, border-color .2s ease; }
+  .lib-card:hover{ transform:translateY(-2px); border-color:var(--gold); }
+  .lib-card .mono{ color:var(--gold); display:block; margin-bottom:8px; }
+  .lib-card h3{ font-size:1.45rem; margin-bottom:10px; }
+  .lib-card p{ color:var(--ink-soft); margin-bottom:16px; }
+  .lib-card .go{ font-weight:600; font-size:.9rem; color:var(--gold); }
+  .book-row{ display:grid; grid-template-columns:190px 1fr; gap:40px; padding:38px 0; border-top:1px solid var(--line); align-items:start; }
+  .book-row:first-of-type{ border-top:none; padding-top:8px; }
+  .book-row img{ width:190px; height:auto; border-radius:2px; box-shadow:0 10px 26px rgba(28,35,49,.28); }
+  .book-row .status{ display:block; margin-bottom:10px; }
+  .book-row .status.live{ color:var(--green); }
+  .book-row .status.soon{ color:var(--gold); }
+  .book-row h3{ font-size:1.7rem; line-height:1.2; margin-bottom:6px; }
+  .book-row .bsub{ font-family:'Fraunces',serif; font-style:italic; color:var(--ink-soft); margin-bottom:16px; }
+  .book-row p{ color:var(--ink-soft); margin-bottom:18px; max-width:62ch; }
+  .book-row .book-ctas{ display:flex; gap:12px; flex-wrap:wrap; }
+  @media (max-width:640px){ .book-row{ grid-template-columns:1fr; gap:22px; } .book-row img{ width:170px; } }
+  .nf{ text-align:center; padding:110px 0 120px; }
+  .nf .big{ font-family:'Fraunces',serif; font-size:clamp(4rem,14vw,8rem); color:var(--gold-soft); line-height:1; margin-bottom:10px; }
+  .nf h1{ font-size:clamp(1.8rem,4vw,2.4rem); margin-bottom:14px; }
+  .nf p{ color:var(--ink-soft); max-width:46ch; margin:0 auto 32px; }
+  .nf .ctas{ display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
 </style>
 </head>
 <body>
-<header class="site">
- <div class="bar">
-  <a class="brand" href="/">Branch of <span>Righteousness</span></a>
-  <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" id="burger">&#9776;</button>
-  <nav class="menu" id="menu" aria-label="Main">
-   <a href="/#mandate">Mandate</a>
-   <a href="/#about">About</a>
-   <a href="/#book">The Journey</a>
-   <a href="/#rhythm">Rhythm</a>
-   <a href="/#teaching">Teaching</a>
-   <a href="/teachings.html">Library</a>
-   <a href="/books.html" class="here">Books</a>
-   <a href="/#groups">Groups</a>
-   <a href="/#give">Give</a>
-   <a href="/#join">Join</a>
-   <a href="/#contact">Contact</a>
-  </nav>
- </div>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="/" style="text-decoration:none;color:inherit"><span class="mark" aria-hidden="true"><svg viewBox="150 90 300 400" xmlns="http://www.w3.org/2000/svg"><g stroke-linecap="round" fill="none" stroke="currentColor"><path d="M300,420 C288,438 268,448 246,452"/><path d="M300,420 C300,440 300,452 300,462"/><path d="M300,420 C312,438 332,448 354,452"/><path d="M300,420 C297,360 303,240 300,168" stroke-width="15"/><path d="M300,308 C282,292 268,270 254,214" stroke-width="10"/><path d="M300,308 C318,292 332,270 346,214" stroke-width="10"/><path d="M300,352 C266,332 240,306 224,244" stroke-width="11"/><path d="M300,352 C334,332 360,306 376,244" stroke-width="11"/><path d="M300,392 C248,368 210,332 198,274" stroke-width="12"/><path d="M300,392 C352,368 390,332 402,274" stroke-width="12"/></g><g fill="currentColor"><path d="M0,-4 C7,-27 -1,-36 -3,-47 C-9,-33 -5,-19 0,-4 Z" transform="translate(198,274) scale(-0.92,0.92)"/><path d="M0,-4 C7,-27 -1,-36 -3,-47 C-9,-33 -5,-19 0,-4 Z" transform="translate(402,274) scale(0.92)"/><path d="M0,-4 C7,-27 -1,-36 -3,-47 C-9,-33 -5,-19 0,-4 Z" transform="translate(224,244) scale(-0.98,0.98)"/><path d="M0,-4 C7,-27 -1,-36 -3,-47 C-9,-33 -5,-19 0,-4 Z" transform="translate(376,244) scale(0.98)"/><path d="M0,-4 C7,-27 -1,-36 -3,-47 C-9,-33 -5,-19 0,-4 Z" transform="translate(254,214) scale(-1.02,1.02)"/><path d="M0,-4 C7,-27 -1,-36 -3,-47 C-9,-33 -5,-19 0,-4 Z" transform="translate(346,214) scale(1.02)"/><path d="M0,-6 C11,-24 15,-40 0,-58 C-15,-40 -11,-24 0,-6 Z" transform="translate(300,168) scale(1.18)"/></g></svg></span> Branch of Righteousness</a>
+    <div class="navlinks">
+      <a href="/#mandate">Mandate</a>
+      <a href="/#about">About</a>
+      <a href="/#book">The Journey</a>
+      <a href="/#rhythm">Rhythm</a>
+      <a href="/#teaching">Teaching</a>
+      <a href="/teachings.html">Library</a>
+      <a href="/books.html" class="here">Books</a>
+      <a href="/#groups">Groups</a>
+      <a href="/#give">Give</a>
+      <a href="/#join">Join</a>
+      <a href="/#contact">Contact</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+      <span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="/#mandate">Mandate</a>
+    <a href="/#about">About</a>
+    <a href="/#book">The Journey</a>
+    <a href="/#rhythm">Rhythm</a>
+    <a href="/#teaching">Teaching</a>
+    <a href="/teachings.html">Library</a>
+    <a href="/books.html" class="here">Books</a>
+    <a href="/#groups">Groups</a>
+    <a href="/#give">Give</a>
+    <a href="/#join">Join</a>
+    <a href="/#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="eyebrow mono">Our books</div>
+    <h1>Books</h1>
+    <p class="sub">Written by Lucky Mahlasela to help ordinary believers go on to maturity: known truth becoming trained character.</p>
+  </div>
 </header>
 
-<section class="hero">
- <div class="eyebrow">Our books</div>
- <h1>Books</h1>
- <div class="rule"></div>
- <p class="lead">Written by Lucky Mahlasela to help ordinary believers go on to maturity: known truth becoming trained character.</p>
+<section>
+  <div class="wrap">
+    <h2 class="group-title">Available now</h2>
+    <p class="group-note">Print and Kindle editions are on Amazon.</p>
+    <div class="book-row">
+      <img src="book-beyond-the-veil.jpg" alt="Cover of Beyond the Veil by Lucky Mahlasela" width="190" height="285" loading="lazy">
+      <div>
+        <span class="status mono live">Available on Amazon</span>
+        <h3>Beyond the Veil</h3>
+        <div class="bsub">A Journey into Christian Mysticism &middot; Entering the Mysteries of God</div>
+        <p>A gentle, Scripture-rooted guide into Christian mysticism for ordinary believers. From the six foundations of Hebrews 6, through the Desert Fathers, Teresa of &Aacute;vila and John of the Cross, to daily practice, the dark night, and union with God.</p>
+        <div class="book-ctas"><a class="btn btn-primary" href="https://www.amazon.com/dp/B0GX36BHX6">Get it on Amazon</a><a class="btn btn-ghost" href="/#contact">Print copies in South Africa</a></div>
+      </div>
+    </div>
+    <div class="book-row">
+      <img src="book-still-on-milk.jpg" alt="Cover of Still on Milk by Lucky Mahlasela" width="190" height="285" loading="lazy">
+      <div>
+        <span class="status mono live">Available on Amazon</span>
+        <h3>Still on Milk</h3>
+        <div class="bsub">A Call to Spiritual Maturity</div>
+        <p>The slow, deliberate path from information to formation: from truth you can recite to truth that has become the reflex your life reaches for first. Each chapter pairs careful biblical teaching with concrete practice.</p>
+        <div class="book-ctas"><a class="btn btn-primary" href="https://www.amazon.com/s?k=Still+on+Milk+Lucky+Mahlasela">Get it on Amazon</a><a class="btn btn-ghost" href="/#contact">Print copies in South Africa</a></div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<main>
- <h2 class="group">Available now</h2>
-
- <div class="book">
-  <img src="/book-beyond-the-veil.jpg" alt="Cover of Beyond the Veil by Lucky Mahlasela" loading="lazy" width="150">
-  <div class="info">
-   <span class="status live">Available on Amazon</span>
-   <h3>Beyond the Veil</h3>
-   <span class="sub">A Journey into Christian Mysticism &middot; Entering the Mysteries of God</span>
-   <p>A gentle, Scripture-rooted guide into Christian mysticism for ordinary believers. From the six foundations of Hebrews 6, through the Desert Fathers, Teresa of &Aacute;vila and John of the Cross, to daily practice, the dark night, and union with God.</p>
-   <a class="btn buy" href="https://www.amazon.com/dp/B0GX36BHX6">Get it on Amazon</a><a class="btn" href="/#contact">Local print copies (South Africa)</a>
+<section>
+  <div class="wrap">
+    <h2 class="group-title">Coming soon</h2>
+    <p class="group-note">New titles in preparation. Join a group or send us a message to hear when each one is released.</p>
+    <div class="book-row">
+      <img src="book-drilling-deep.jpg" alt="Cover of Drilling Deep by Lucky Mahlasela" width="190" height="285" loading="lazy">
+      <div>
+        <span class="status mono soon">Coming soon</span>
+        <h3>Drilling Deep</h3>
+        <div class="bsub">Building Christian Leadership on the Bedrock of Christ</div>
+        <p>What is your leadership standing on? A look beneath the surface of Christian leadership at five unstable soils that quietly undermine a calling: fear, ego, pride, greed, and moral compromise, and the foundations that overcome them.</p>
+      </div>
+    </div>
+    <div class="book-row">
+      <img src="book-faith-of-abraham.jpg" alt="Cover of The Faith of Our Father Abraham by Lucky Mahlasela" width="190" height="285" loading="lazy">
+      <div>
+        <span class="status mono soon">Coming soon</span>
+        <h3>The Faith of Our Father Abraham</h3>
+        <div class="bsub">Trusting the God Who Raises the Dead &mdash; From Promise to Fullness</div>
+        <p>Twenty short chapters following Abraham from promise to fullness: a word spoken into impossibility, righteousness received before any sign, and a covenant no one can alter.</p>
+      </div>
+    </div>
+    <div class="book-row">
+      <img src="book-contrary-spirit.jpg" alt="Cover of A Contrary Spirit by Lucky Mahlasela" width="190" height="285" loading="lazy">
+      <div>
+        <span class="status mono soon">Coming soon</span>
+        <h3>A Contrary Spirit</h3>
+        <div class="bsub">When the Place of Planting and the Place of Watering No Longer Agree</div>
+        <p>Where are your roots actually reaching? A gentle, honest look at being present in one house while drawing life from another, and a call to return to one field, one river, and one source of life.</p>
+      </div>
+    </div>
+    <div class="book-row">
+      <img src="book-value.jpg" alt="Cover of VALUE by Lucky Mahlasela" width="190" height="285" loading="lazy">
+      <div>
+        <span class="status mono soon">Coming soon</span>
+        <h3>VALUE</h3>
+        <div class="bsub">The Relationships Made by the Spirit</div>
+        <p>Discernment, loyalty, and restoration in Christian relationships, through the story of Paul, Barnabas, and John Mark. What do we truly value when faithfulness begins to cost us something?</p>
+      </div>
+    </div>
+    <div class="book-row">
+      <img src="book-blind-spots.jpg" alt="Cover of Blind Spots of a Shepherd by Lucky Mahlasela" width="190" height="285" loading="lazy">
+      <div>
+        <span class="status mono soon">Coming soon</span>
+        <h3>Blind Spots of a Shepherd</h3>
+        <div class="bsub">A novel inspired by true events</div>
+        <p>A story of leadership, discernment, betrayal, and restoration, followed by reflections for leaders. Discernment is not suspicion; it is love guided by truth.</p>
+      </div>
+    </div>
   </div>
- </div>
+</section>
 
- <div class="book">
-  <img src="/book-still-on-milk.jpg" alt="Cover of Still on Milk by Lucky Mahlasela" loading="lazy" width="150">
-  <div class="info">
-   <span class="status live">Available on Amazon</span>
-   <h3>Still on Milk</h3>
-   <span class="sub">A Call to Spiritual Maturity</span>
-   <p>The slow, deliberate path from information to formation: from truth you can recite to truth that has become the reflex your life reaches for first. Each chapter pairs careful biblical teaching with concrete practice.</p>
-   <a class="btn buy" href="https://www.amazon.com/s?k=Still+on+Milk+Lucky+Mahlasela">Get it on Amazon</a><a class="btn" href="/#contact">Local print copies (South Africa)</a>
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="brand"><span class="mark">✦</span> Branch of Righteousness</div>
+    </div>
+    <p class="foot-verse">"I in them, and You in Me, that they may be made perfect in one." — John 17:23</p>
+    <div class="copyline">
+      <span>© <span id="year"></span> Branch of Righteousness</span>
+      <span>Built on Scripture, walking through Beyond the Veil</span>
+    </div>
   </div>
- </div>
-
- <h2 class="group">Coming soon</h2>
- <p class="group-note">New titles in preparation. Join a group or send us a message to hear when each one is released.</p>
-
- <div class="book">
-  <img src="/book-drilling-deep.jpg" alt="Cover of Drilling Deep by Lucky Mahlasela" loading="lazy" width="150">
-  <div class="info">
-   <span class="status soon">Coming soon</span>
-   <h3>Drilling Deep</h3>
-   <span class="sub">Building Christian Leadership on the Bedrock of Christ</span>
-   <p>What is your leadership standing on? A look beneath the surface of Christian leadership at five unstable soils that quietly undermine a calling: fear, ego, pride, greed, and moral compromise, and the foundations that overcome them.</p>
-   
-  </div>
- </div>
-
- <div class="book">
-  <img src="/book-faith-of-abraham.jpg" alt="Cover of The Faith of Our Father Abraham by Lucky Mahlasela" loading="lazy" width="150">
-  <div class="info">
-   <span class="status soon">Coming soon</span>
-   <h3>The Faith of Our Father Abraham</h3>
-   <span class="sub">Trusting the God Who Raises the Dead &mdash; From Promise to Fullness</span>
-   <p>Twenty short chapters following Abraham from promise to fullness: a word spoken into impossibility, righteousness received before any sign, and a covenant no one can alter.</p>
-   
-  </div>
- </div>
-
- <div class="book">
-  <img src="/book-contrary-spirit.jpg" alt="Cover of A Contrary Spirit by Lucky Mahlasela" loading="lazy" width="150">
-  <div class="info">
-   <span class="status soon">Coming soon</span>
-   <h3>A Contrary Spirit</h3>
-   <span class="sub">When the Place of Planting and the Place of Watering No Longer Agree</span>
-   <p>Where are your roots actually reaching? A gentle, honest look at being present in one house while drawing life from another, and a call to return to one field, one river, and one source of life.</p>
-   
-  </div>
- </div>
-
- <div class="book">
-  <img src="/book-value.jpg" alt="Cover of VALUE by Lucky Mahlasela" loading="lazy" width="150">
-  <div class="info">
-   <span class="status soon">Coming soon</span>
-   <h3>VALUE</h3>
-   <span class="sub">The Relationships Made by the Spirit</span>
-   <p>Discernment, loyalty, and restoration in Christian relationships, through the story of Paul, Barnabas, and John Mark. What do we truly value when faithfulness begins to cost us something?</p>
-   
-  </div>
- </div>
-
- <div class="book">
-  <img src="/book-blind-spots.jpg" alt="Cover of Blind Spots of a Shepherd by Lucky Mahlasela" loading="lazy" width="150">
-  <div class="info">
-   <span class="status soon">Coming soon</span>
-   <h3>Blind Spots of a Shepherd</h3>
-   <span class="sub">A novel inspired by true events</span>
-   <p>A story of leadership, discernment, betrayal, and restoration, followed by reflections for leaders. Discernment is not suspicion; it is love guided by truth.</p>
-   
-  </div>
- </div>
-
- <p class="back"><a href="/">&larr; Back to the home page</a></p>
-</main>
-
-<footer class="site">
- <div class="mark">&#10022; Branch of Righteousness</div>
- <em>&ldquo;I in them, and You in Me, that they may be made perfect in one.&rdquo; &mdash; John 17:23</em>
- &copy; Branch of Righteousness &middot; Built on Scripture, walking through Beyond the Veil
 </footer>
-
 <script>
 (function(){
- var b=document.getElementById('burger'),m=document.getElementById('menu');
- b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
- m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded','false');}});
+ var t=document.getElementById('navToggle'),m=document.getElementById('mobileMenu');
+ if(t&&m){t.addEventListener('click',function(){var o=m.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');});}
+ var y=document.getElementById('year'); if(y){y.textContent=new Date().getFullYear();}
 })();
 </script>
 </body>
