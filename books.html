@@ -13,6 +13,7 @@
 <meta property="og:site_name" content="Branch of Righteousness">
 <meta property="og:image" content="https://branchofrighteousness.org/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -464,12 +465,37 @@
   .book-row .bsub{ font-family:'Fraunces',serif; font-style:italic; color:var(--ink-soft); margin-bottom:16px; }
   .book-row p{ color:var(--ink-soft); margin-bottom:18px; max-width:62ch; }
   .book-row .book-ctas{ display:flex; gap:12px; flex-wrap:wrap; }
+  .book-buy-note{ font-size:0.92rem; color:var(--ink-soft); margin-top:14px; margin-bottom:0; }
+  .book-buy-note a, .group-note a{ color:var(--green); }
   @media (max-width:640px){ .book-row{ grid-template-columns:1fr; gap:22px; } .book-row img{ width:170px; } }
   .nf{ text-align:center; padding:110px 0 120px; }
   .nf .big{ font-family:'Fraunces',serif; font-size:clamp(4rem,14vw,8rem); color:var(--gold-soft); line-height:1; margin-bottom:10px; }
   .nf h1{ font-size:clamp(1.8rem,4vw,2.4rem); margin-bottom:14px; }
   .nf p{ color:var(--ink-soft); max-width:46ch; margin:0 auto 32px; }
   .nf .ctas{ display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+
+  /* Header brand stays on one line on desktop */
+  nav .brand{ white-space:nowrap; }
+
+  /* Footer contact details */
+  footer .foot-contact{
+    font-size:0.88rem; color:#C7CBD6; line-height:1.75; font-style:normal;
+  }
+  footer .foot-contact a{ color:var(--gold-soft); text-decoration:none; }
+  footer .foot-contact a:hover, footer .foot-contact a:focus-visible{ text-decoration:underline; }
+
+  /* Small gold labels on light backgrounds: slightly darker gold for readability */
+  .eyebrow,
+  .section-head .mono,
+  .stone-num,
+  .rhythm-card .mono,
+  .cycle-item .mono,
+  .teaching-when .mono,
+  .teaching-item .mono,
+  .group-card .tag,
+  .lib-card .mono,
+  .lib-card .go,
+  .book-row .status.soon{ color:#82601F; }
 </style>
 </head>
 <body>
@@ -520,7 +546,7 @@
 <section>
   <div class="wrap">
     <h2 class="group-title">Available now</h2>
-    <p class="group-note">Print and Kindle editions are on Amazon.</p>
+    <p class="group-note">Print and Kindle editions are on Amazon, and you can buy <em>Beyond the Veil</em> directly from Lucky.</p>
     <div class="book-row">
       <img src="book-beyond-the-veil.jpg" alt="Cover of Beyond the Veil by Lucky Mahlasela" width="190" height="285" loading="lazy">
       <div>
@@ -528,7 +554,8 @@
         <h3>Beyond the Veil</h3>
         <div class="bsub">A Journey into Christian Mysticism &middot; Entering the Mysteries of God</div>
         <p>A gentle, Scripture-rooted guide into Christian mysticism for ordinary believers. From the six foundations of Hebrews 6, through the Desert Fathers, Teresa of &Aacute;vila and John of the Cross, to daily practice, the dark night, and union with God.</p>
-        <div class="book-ctas"><a class="btn btn-primary" href="https://www.amazon.com/dp/B0GX36BHX6">Get it on Amazon</a><a class="btn btn-ghost" href="/#contact">Print copies in South Africa</a></div>
+        <div class="book-ctas"><a class="btn btn-primary" href="https://wa.me/27715410000?text=Hello%2C%20I%27d%20like%20to%20order%20Beyond%20the%20Veil%20%28R200%29.">Buy direct from Lucky, R200</a><a class="btn btn-ghost" href="https://www.amazon.co.za/dp/1048321665">Paperback on Amazon South Africa</a><a class="btn btn-ghost" href="https://www.amazon.com/dp/B0GX36BHX6">Kindle edition on Amazon</a></div>
+        <p class="book-buy-note">WhatsApp <a href="https://wa.me/27715410000">+27 71 541 0000</a> or <a href="https://wa.me/27656167349">+27 65 616 7349</a></p>
       </div>
     </div>
     <div class="book-row">
@@ -538,7 +565,7 @@
         <h3>Still on Milk</h3>
         <div class="bsub">A Call to Spiritual Maturity</div>
         <p>The slow, deliberate path from information to formation: from truth you can recite to truth that has become the reflex your life reaches for first. Each chapter pairs careful biblical teaching with concrete practice.</p>
-        <div class="book-ctas"><a class="btn btn-primary" href="https://www.amazon.com/s?k=Still+on+Milk+Lucky+Mahlasela">Get it on Amazon</a><a class="btn btn-ghost" href="/#contact">Print copies in South Africa</a></div>
+        <div class="book-ctas"><a class="btn btn-primary" href="https://www.amazon.com/dp/B0HJFT3MYJ">Kindle edition on Amazon</a><a class="btn btn-ghost" href="https://www.amazon.com/dp/1048370380">Paperback on Amazon</a></div>
       </div>
     </div>
   </div>
@@ -546,12 +573,12 @@
 
 <section>
   <div class="wrap">
-    <h2 class="group-title">Coming soon</h2>
-    <p class="group-note">New titles in preparation. Join a group or send us a message to hear when each one is released.</p>
+    <h2 class="group-title">On the way</h2>
+    <p class="group-note">New titles in preparation. To hear when each one is released, send <a href="https://wa.me/27715410000?text=NOTIFY">NOTIFY on WhatsApp</a> to +27 71 541 0000.</p>
     <div class="book-row">
       <img src="book-drilling-deep.jpg" alt="Cover of Drilling Deep by Lucky Mahlasela" width="190" height="285" loading="lazy">
       <div>
-        <span class="status mono soon">Coming soon</span>
+        <span class="status mono soon">On the way</span>
         <h3>Drilling Deep</h3>
         <div class="bsub">Building Christian Leadership on the Bedrock of Christ</div>
         <p>What is your leadership standing on? A look beneath the surface of Christian leadership at five unstable soils that quietly undermine a calling: fear, ego, pride, greed, and moral compromise, and the foundations that overcome them.</p>
@@ -560,7 +587,7 @@
     <div class="book-row">
       <img src="book-faith-of-abraham.jpg" alt="Cover of The Faith of Our Father Abraham by Lucky Mahlasela" width="190" height="285" loading="lazy">
       <div>
-        <span class="status mono soon">Coming soon</span>
+        <span class="status mono soon">On the way</span>
         <h3>The Faith of Our Father Abraham</h3>
         <div class="bsub">Trusting the God Who Raises the Dead &mdash; From Promise to Fullness</div>
         <p>Twenty short chapters following Abraham from promise to fullness: a word spoken into impossibility, righteousness received before any sign, and a covenant no one can alter.</p>
@@ -569,7 +596,7 @@
     <div class="book-row">
       <img src="book-contrary-spirit.jpg" alt="Cover of A Contrary Spirit by Lucky Mahlasela" width="190" height="285" loading="lazy">
       <div>
-        <span class="status mono soon">Coming soon</span>
+        <span class="status mono soon">On the way</span>
         <h3>A Contrary Spirit</h3>
         <div class="bsub">When the Place of Planting and the Place of Watering No Longer Agree</div>
         <p>Where are your roots actually reaching? A gentle, honest look at being present in one house while drawing life from another, and a call to return to one field, one river, and one source of life.</p>
@@ -578,7 +605,7 @@
     <div class="book-row">
       <img src="book-value.jpg" alt="Cover of VALUE by Lucky Mahlasela" width="190" height="285" loading="lazy">
       <div>
-        <span class="status mono soon">Coming soon</span>
+        <span class="status mono soon">On the way</span>
         <h3>VALUE</h3>
         <div class="bsub">The Relationships Made by the Spirit</div>
         <p>Discernment, loyalty, and restoration in Christian relationships, through the story of Paul, Barnabas, and John Mark. What do we truly value when faithfulness begins to cost us something?</p>
@@ -587,7 +614,7 @@
     <div class="book-row">
       <img src="book-blind-spots.jpg" alt="Cover of Blind Spots of a Shepherd by Lucky Mahlasela" width="190" height="285" loading="lazy">
       <div>
-        <span class="status mono soon">Coming soon</span>
+        <span class="status mono soon">On the way</span>
         <h3>Blind Spots of a Shepherd</h3>
         <div class="bsub">A novel inspired by true events</div>
         <p>A story of leadership, discernment, betrayal, and restoration, followed by reflections for leaders. Discernment is not suspicion; it is love guided by truth.</p>
@@ -600,6 +627,12 @@
   <div class="wrap">
     <div>
       <div class="brand"><span class="mark">✦</span> Branch of Righteousness</div>
+      <address class="foot-contact" style="margin-top:14px;">
+        17642, Ext 17, Albert Luthuli Dr, Embalenhle, Mpumalanga<br>
+        <a href="mailto:thebranchofrighteousness5@gmail.com">thebranchofrighteousness5@gmail.com</a><br>
+        WhatsApp <a href="https://wa.me/27715410000">+27 71 541 0000</a> / <a href="https://wa.me/27656167349">+27 65 616 7349</a><br>
+        <a href="/privacy.html">Privacy</a>
+      </address>
     </div>
     <p class="foot-verse">"I in them, and You in Me, that they may be made perfect in one." — John 17:23</p>
     <div class="copyline">
