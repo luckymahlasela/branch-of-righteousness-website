@@ -13,6 +13,7 @@
 <meta property="og:site_name" content="Branch of Righteousness">
 <meta property="og:image" content="https://branchofrighteousness.org/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -470,6 +471,29 @@
   .nf h1{ font-size:clamp(1.8rem,4vw,2.4rem); margin-bottom:14px; }
   .nf p{ color:var(--ink-soft); max-width:46ch; margin:0 auto 32px; }
   .nf .ctas{ display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+
+  /* Header brand stays on one line on desktop */
+  nav .brand{ white-space:nowrap; }
+
+  /* Footer contact details */
+  footer .foot-contact{
+    font-size:0.88rem; color:#C7CBD6; line-height:1.75; font-style:normal;
+  }
+  footer .foot-contact a{ color:var(--gold-soft); text-decoration:none; }
+  footer .foot-contact a:hover, footer .foot-contact a:focus-visible{ text-decoration:underline; }
+
+  /* Small gold labels on light backgrounds: slightly darker gold for readability */
+  .eyebrow,
+  .section-head .mono,
+  .stone-num,
+  .rhythm-card .mono,
+  .cycle-item .mono,
+  .teaching-when .mono,
+  .teaching-item .mono,
+  .group-card .tag,
+  .lib-card .mono,
+  .lib-card .go,
+  .book-row .status.soon{ color:#82601F; }
 </style>
 </head>
 <body>
@@ -560,6 +584,12 @@
   <div class="wrap">
     <div>
       <div class="brand"><span class="mark">✦</span> Branch of Righteousness</div>
+      <address class="foot-contact" style="margin-top:14px;">
+        17642, Ext 17, Albert Luthuli Dr, Embalenhle, Mpumalanga<br>
+        <a href="mailto:thebranchofrighteousness5@gmail.com">thebranchofrighteousness5@gmail.com</a><br>
+        WhatsApp <a href="https://wa.me/27715410000">+27 71 541 0000</a> / <a href="https://wa.me/27656167349">+27 65 616 7349</a><br>
+        <a href="/privacy.html">Privacy</a>
+      </address>
     </div>
     <p class="foot-verse">"I in them, and You in Me, that they may be made perfect in one." — John 17:23</p>
     <div class="copyline">
